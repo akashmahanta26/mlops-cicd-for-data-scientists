@@ -2,7 +2,7 @@
 model, so they're fast and never flaky. The built container's /predict path is
 covered separately by the smoke test in the build job."""
 
-# from fastapi.testclient import TestClient
+from fastapi.testclient import TestClient
 
 from my_ml_project.api import app, to_risk_band
 from my_ml_project.data import TARGET, load_data
