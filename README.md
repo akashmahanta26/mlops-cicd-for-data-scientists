@@ -4,7 +4,7 @@ A small, runnable companion to **Part 4** of the
 [MLOps for Data Scientists](https://futureproofds.com/blog/mlops-for-data-scientists)
 course. It's a churn prediction service with a **working GitHub Actions pipeline**
 already wired up. You don't write any YAML, you fork it, turn Actions on, push a
-commit, and watch the pipeline go green. Budget about **10 minutes**.
+commit, and watch the pipeline go green. Budget about **15 minutes**.
 
 ---
 
